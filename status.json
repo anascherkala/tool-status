@@ -1,0 +1,5 @@
+{
+  "copies": {
+    "client1": { "active": true, "end": "2027-12-01", "message": "" }
+  }
+}
